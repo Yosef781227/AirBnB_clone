@@ -5,6 +5,8 @@ import re
 from models import storage
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """command interpreter to interact with storage"""
     prompt = '(hbnb) '
